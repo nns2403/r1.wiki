@@ -26,3 +26,7 @@ This research aims to analyse productions of classic plays by different director
 - The impact of socio-cultural factors on theatre productions
 - Percentage of directors tackling specific plays in different periods
 - The relationship between cultural context and production choices
+
+# Sources
+
+https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D1%8F:%D0%A2%D0%B5%D0%B0%D1%82%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5_%D1%80%D0%B5%D0%B6%D0%B8%D1%81%D1%81%D1%91%D1%80%D1%8B_%D0%BF%D0%BE_%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B0%D0%BC
