@@ -17,3 +17,27 @@ Genre or Style
 Festivals 
 
 Institutions Affiliated With 
+
+# Plays
+
+Title
+
+*Original Title
+
+Author
+
+Director
+
+Year of Production
+
+Venue
+
+Country
+
+Genre
+
+Length of Run
+
+Impact
+
+
