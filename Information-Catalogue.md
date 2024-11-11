@@ -1,4 +1,6 @@
-# Director
+# Objects
+
+## Director
 
 * Full Name 
 
@@ -11,7 +13,7 @@
 * Style
 
 
-# Play
+## Play
 
 * Title
 
@@ -24,7 +26,7 @@
 * Genre
 
 
-# Production
+## Production
 
 * Title
 
@@ -39,11 +41,22 @@
 * Year end
 
 
-# Organization
+## Organization
 
 * Type
 
 * Place
+
+
+
+
+
+# Relation beteen objects
+
+a production is based on a play
+a director creates a production
+an organization provides a production
+
 
 
 
