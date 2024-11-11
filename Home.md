@@ -8,7 +8,7 @@ This research aims to analyse productions of classic plays by different director
 
 * [Issues and research questions](https://github.com/nns2403/r1/wiki/Issues-and-research-questions)
 
-* List of plays
+* List of directors
 
 * [Information catalogue](https://github.com/nns2403/r1/wiki/Information-Catalogue)
 
