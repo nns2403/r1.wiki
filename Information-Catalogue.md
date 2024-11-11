@@ -54,8 +54,16 @@
 # Relation beteen objects
 
 a production is based on a play
+
 a director creates a production
+
 an organization provides a production
+
+a play has influence on director
+
+an organization has influece on director
+
+
 
 
 
