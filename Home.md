@@ -1,6 +1,7 @@
 # Evolution of Classical Play Productions in Contemporary Theatre: An Analysis of Directorial Interpretations
 
-This research aims to analyse productions of classic plays by different directors over the last 20 years (2000-2020). We seek to identify trends in interpretation, trace the influence of cultural contexts, and examine changes in production approaches.
+This research aims to analyze the staging of classical plays by various directors over the past 20 years (2000-2020). It seeks to identify trends in interpretation, trace the influence of cultural context, and explore shifts in approaches to staging.
+
 
 ## Information System
 
