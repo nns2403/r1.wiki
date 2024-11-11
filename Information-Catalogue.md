@@ -47,6 +47,8 @@
 
 * Place
 
+* Feature
+
 
 
 
@@ -61,7 +63,7 @@ an organization provides a production
 
 a play has influence on director
 
-an organization has influece on director
+an organization has influence on director
 
 
 
