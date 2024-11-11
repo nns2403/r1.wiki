@@ -6,7 +6,7 @@ This research aims to analyse productions of classic plays by different director
 
 ### The Research Phase
 
-* Issues and research questions
+* [Issues and research questions] (https://github.com/nns2403/r1/wiki/Issues-and-research-questions)
 
 * List of plays
 
