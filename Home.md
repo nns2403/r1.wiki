@@ -10,6 +10,6 @@ This research aims to analyse productions of classic plays by different director
 
 * List of plays
 
-* Information catalogue
+* [Information catalogue](https://github.com/nns2403/r1/wiki/Information-Catalogue)
 
 
