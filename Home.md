@@ -9,7 +9,7 @@ This research aims to analyze the staging of classical plays by various director
 
 * [Issues and research questions](https://github.com/nns2403/r1/wiki/Issues-and-research-questions)
 
-* List of directors
+* [List of directors](https://github.com/nns2403/r1/wiki/List-of-directors)
 
 * [Information catalogue](https://github.com/nns2403/r1/wiki/Information-Catalogue)
 
