@@ -1,43 +1,52 @@
-# Directors
+# Director
 
-Full Name 
+* Full Name 
 
-Gender
+* Gender
 
-Country 
+* Country 
 
-Age 
+* Year of birth
 
-Years Active 
+* Style
 
-Number of Productions
 
-Genre or Style
+# Play
 
-Festivals 
+* Title
 
-Institutions Affiliated With 
+* Author
 
-# Plays
+* Year of publication
 
-Title
+* Country
 
-*Original Title
+* Genre
 
-Author
 
-Director
+# Production
 
-Year of Production
+* Title
 
-Venue
+* Director
 
-Country
+* Place
 
-Genre
+* Organization
 
-Length of Run
+* Year start
 
-Impact
+* Year end
+
+
+# Organization
+
+* Type
+
+* Place
+
+
+
+
 
 
