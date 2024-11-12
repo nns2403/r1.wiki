@@ -61,9 +61,9 @@ a director creates a production
 
 an organization provides a production
 
-a play has influence on director
+a play influences on director
 
-an organization has influence on director
+an organization influences on director
 
 
 
