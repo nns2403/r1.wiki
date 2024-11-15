@@ -50,6 +50,36 @@
 * Feature
 
 
+## Background 
+
+* Place of Birth
+
+* Event
+
+* Person
+
+
+## Event
+
+* Name
+
+* Date
+
+* Type
+
+
+## Concept
+
+* Main Issue
+
+* Approach
+
+* Feature
+
+
+# Problem
+
+* Type
 
 
 
