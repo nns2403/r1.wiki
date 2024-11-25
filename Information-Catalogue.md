@@ -36,9 +36,9 @@
 
 * Organization
 
-* Year start
+* First show
 
-* Year end
+
 
 
 ## Organization
@@ -58,23 +58,19 @@
 
 * Person
 
-
-## Event
-
-* Name
-
-* Date
-
-* Type
-
-
-## Concept
-
-* Main Issue
-
 * Approach
 
 * Feature
+
+
+## Author
+
+* Name
+
+
+## Direction
+
+* Direction
 
 
 ## Problem
