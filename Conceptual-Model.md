@@ -1,4 +1,4 @@
-# Relation beteen objects
+# Relation between objects
 
 a production is based on a play
 
