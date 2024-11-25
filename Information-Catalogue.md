@@ -83,29 +83,7 @@
 
 
 
-# Relation beteen objects
 
-a production is based on a play
-
-a director creates a production
-
-an organization provides a production
-
-a play influences a director
-
-an organization influences a director
-
-a play includes a problem
-
-a problem is a part of concept
-
-a production based on concept 
-
-an event influences concept
-
-background influences concept
-
-background is a part of director
 
 
 
