@@ -20,8 +20,10 @@ background influences a direction
 
 a direction is a part of director
 
+an author wrote a play
 
 
 
 
-![conceptual model 2](https://github.com/user-attachments/assets/f36c1316-ea39-4a7a-9ef7-9067ff090158)
+![conceptual_model](https://github.com/user-attachments/assets/84eef1a7-9d66-4e53-995b-ee4459113483)
+
