@@ -13,4 +13,6 @@ This research aims to analyze the staging of classical plays by various director
 
 * [Information catalogue](https://github.com/nns2403/r1/wiki/Information-Catalogue)
 
+* [Conceptual model](https://github.com/nns2403/r1/wiki/Conceptual-Model)
+
 
