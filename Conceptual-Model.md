@@ -4,21 +4,21 @@ a production is based on a play
 
 a director creates a production
 
-an organization provides a production
+an organization provides a production (provides human, financial and technical means for)
 
 a play inspires a director
 
-an organization influences a director
+an organization influences a director (e.g. a festival, etc.)
 
 a play includes a problem
 
-a production based on problem 
+a production is based on problem 
 
-background is a part of director
+a director has a background
 
-background influences a direction
+background influences a direction (style of direction)
 
-a direction is a part of director
+a director has a direction
 
 an author wrote a play
 
