@@ -6,7 +6,7 @@ a director creates a production
 
 an organization provides a production
 
-a play influences a director
+a play inspires a director
 
 an organization influences a director
 
