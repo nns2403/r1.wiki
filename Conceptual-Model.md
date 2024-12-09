@@ -27,5 +27,5 @@ a director has a style
 a mentor influences a director
 
 
-![conceptual_model](https://github.com/user-attachments/assets/84eef1a7-9d66-4e53-995b-ee4459113483)
+![conceptual_model](https://github.com/nns2403/r1/blob/main/conceptual_model.png)
 
