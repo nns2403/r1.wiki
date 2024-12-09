@@ -14,7 +14,7 @@ a play includes a problem
 
 a production is based on problem 
 
-a director has a background
+a director has historical background
 
 background influences a direction (style of direction)
 
@@ -22,7 +22,9 @@ a director has a direction
 
 an author wrote a play
 
+a director has a style
 
+a mentor influences a director
 
 
 ![conceptual_model](https://github.com/user-attachments/assets/84eef1a7-9d66-4e53-995b-ee4459113483)
