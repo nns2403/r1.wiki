@@ -28,4 +28,3 @@ This list was compiled by the author of the work based on various sources such a
 23. [Teodoros Terzopulos](https://ru.wikipedia.org/wiki/Терзопулос,_Теодорос)
 24. [Thomas Ostermeier](https://ru.wikipedia.org/wiki/Остермайер,_Томас)
 
-50. [Ivan Vyrypaev](https://ru.wikipedia.org/wiki/Вырепаев,_Иван_Александрович)
