@@ -6,11 +6,11 @@
 
 * Gender
 
-* Country 
-
 * Year of birth
 
-* Style
+* Country 
+
+* Place of Birth
 
 
 ## Play
@@ -39,8 +39,6 @@
 * First show
 
 
-
-
 ## Organization
 
 * Type
@@ -50,22 +48,21 @@
 * Feature
 
 
-## Background 
-
-* Place of Birth
+## Historical Background 
 
 * Event
 
-* Person
 
-* Approach
+## Mentor
 
-* Feature
+* Name
 
 
 ## Author
 
 * Name
+
+* Text
 
 
 ## Direction
@@ -76,6 +73,13 @@
 ## Problem
 
 * Type
+
+
+## Style
+
+* Approach
+
+* Feature
 
 
 
