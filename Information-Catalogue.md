@@ -64,6 +64,10 @@
 
 * Text
 
+* Year of birth
+
+* Country
+
 
 ## Direction
 
