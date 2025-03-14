@@ -4,14 +4,24 @@ The research will address which classic texts have remained consistently popular
 
 ## Research questions
 
-Which classical plays have been most frequently staged in the past 20 years?
+Which classic plays have been produced most often between 2000 and 2020?
 
-What trends in play selection have emerged among directors, and how have they evolved over time?
+What kind of plays do directors choose, more contemporary or classic?
 
-How have directors’ interpretive approaches to classical plays changed over time?
+What is the relationship between the year of production and a selected play?
 
-How do cultural and socio-political events influence the timing and interpretation of classical play productions?
+What is the relationship between the country of production and a selected play?
 
-How does the cultural context of the director’s country influence their approach to classical plays?
+How many directors prefer to direct their own play?
 
-What variations exist in staging between directors from different regions or cultures?
+Who is the most popular playwright from 2000 to 2020?
+
+Does the play of the year/period exist? (Check the most popular play for each year)   
+
+How have directors' interpretations of classic plays changed over time?
+
+How do cultural and socio-political events influence the timing and interpretation of classic play productions?
+
+How does the cultural context of the director's country influence his or her approach to classic plays?
+
+What differences in staging exist between directors from different regions or cultures?
